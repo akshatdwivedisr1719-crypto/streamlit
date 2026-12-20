@@ -1,6 +1,6 @@
 # Streamlit – Employee Data Viewer & SQLite Database Manager
 
-A beginner-friendly Python project demonstrating how to build interactive web applications with **Streamlit**, display CSV data using **Pandas**, work with images using **OpenCV**, and perform database operations using **SQLite**.
+A beginner-friendly Python project demonstrating how to build interactive web applications with **Streamlit**, display CSV data using **Pandas**, and perform database operations using **SQLite**.
 
 The project contains two separate Streamlit applications:
 
@@ -26,7 +26,6 @@ streamlit/
 | Python | Main programming language |
 | Streamlit | Builds interactive web applications |
 | Pandas | Reads and displays CSV data |
-| OpenCV (`cv2`) | Loads image files |
 | SQLite | Lightweight relational database |
 | `sqlite3` | Python interface for SQLite |
 
@@ -84,7 +83,6 @@ pip install streamlit pandas opencv-python
 - Provides an age slider.
 - Displays a greeting and the selected age when a name is entered.
 - Displays the employee dataset.
-- Loads and displays an image using OpenCV and Streamlit.
 
 ### Run the application
 
@@ -179,8 +177,8 @@ By exploring this project, you can practice:
 
 ## Author
 
-**Your Name**
+**Akshat Dwivedi**
 
 ---
 
-*This project is intended for learning Streamlit, Pandas, OpenCV, Python's SQLite integration, and basic SQL operations.*
+*This project is intended for learning Streamlit, Pandas, Python's SQLite integration, and basic SQL operations.*
