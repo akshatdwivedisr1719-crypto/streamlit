@@ -94,7 +94,7 @@ Streamlit will start a local development server and show the application URL in 
 
 ### Important
 
-The application reads `Employ.csv` and the image using relative paths. Run it from the project folder so these files can be found. The image feature requires the missing `s8ve03ia3ch31.webp` file to be added to the folder.
+The application reads `Employ.csv` and the image using relative paths. Run it from the project folder so these files can be found.
 
 ## Application 2: SQLite Database Manager
 
