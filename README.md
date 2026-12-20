@@ -17,8 +17,6 @@ streamlit/
 └── Akshat.db       # SQLite database file included in the project
 ```
 
-> **Image note:** `app.py` refers to an image named `s8ve03ia3ch31.webp`. That image is not included in the supplied ZIP. Add the image to this folder or update the image path in `app.py` before using the image-display feature.
-
 ## Technologies Used
 
 | Technology | Purpose |
